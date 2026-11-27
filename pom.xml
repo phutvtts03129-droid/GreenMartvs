@@ -93,6 +93,13 @@
             <version>2.0.0</version>
         </dependency>
 
+        <!-- DRIVER POSTGRESQL (NEON) -->
+        <dependency>
+            <groupId>org.postgresql</groupId>
+            <artifactId>postgresql</artifactId>
+            <version>42.7.4</version>
+        </dependency>
+
         <!-- DRIVER SQL SERVER -->
         <dependency>
             <groupId>com.microsoft.sqlserver</groupId>
